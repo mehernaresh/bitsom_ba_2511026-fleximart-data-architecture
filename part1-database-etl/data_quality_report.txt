@@ -1,0 +1,22 @@
+=== FlexiMart Data Quality Report ===
+
+--- CUSTOMERS ---
+Records processed: 26
+Duplicates dropped: 1
+Missing emails filled: 5
+Invalid phones: 0
+Invalid registration dates: 0
+
+--- PRODUCTS ---
+Records processed: 20
+Duplicates dropped: 0
+Missing categories: 0
+Invalid prices corrected: 3
+
+--- SALES ---
+Records processed: 41
+Duplicates dropped: 1
+Missing customer/product IDs removed: 5
+Invalid transaction dates: 0
+Invalid unit prices: 0
+
